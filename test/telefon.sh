@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Sanal telefonda: kur, aç, oyna, kapat-aç, ekran görüntüsü al; çökerse hata ver
-set -uo pipefail
+set -euo pipefail
 P=com.kristalblok.oyun; mkdir -p ekran
 shot() { adb exec-out screencap -p > "ekran/$1.png"; }
 adb install -r cikti/deneme.apk || exit 1

@@ -11,7 +11,7 @@ const KEY = 'kristal-blok-1', BG = '#131238';
 // Kaydı telefonun kalıcı deposunda tut: oyun açılmadan localStorage'a koy, her yazışta geri gönder
 const bridge = (saved) => `(function(){try{
   var K=${JSON.stringify(KEY)},s=${JSON.stringify(saved).replace(/</g, '\\u003c')};
-  if(s)localStorage.setItem(K,s);
+  if(s)try{localStorage.setItem(K,s)}catch(e){}
   var set=Storage.prototype.setItem;
   Storage.prototype.setItem=function(k,v){try{set.call(this,k,v)}finally{if(k===K)window.ReactNativeWebView.postMessage(String(v))}};
 }catch(e){}})();`;
