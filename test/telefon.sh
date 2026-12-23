@@ -15,6 +15,7 @@ for y in "18 25" "50 50" "82 77"; do set -- $y   # üç parçayı tahtanın alt�
   adb shell input swipe $((W*$1/100)) $((H*76/100)) $((W*$2/100)) $((H*64/100)) 1500; sleep 2
 done; shot 4-hamle
 adb shell am force-stop $P; adb shell monkey -p $P -c android.intent.category.LAUNCHER 1 >/dev/null; sleep 15; shot 5-yeniden
+tap 50 "${OYNA_Y:-53}" 6; shot 6-devam   # yarım bölüm aynen gelmeli
 adb logcat -d > ekran/log.txt
 adb shell pidof $P || { echo "Uygulama kapanmış"; exit 1; }
 if grep -E "FATAL EXCEPTION|ReactNativeJS: .*Error" ekran/log.txt; then exit 1; fi
