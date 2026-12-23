@@ -2,7 +2,7 @@
   "expo": {
     "name": "Kristal Blok",
     "slug": "kristal-blok",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#131238",
@@ -15,7 +15,7 @@
     "icon": "./assets/ikon.png",
     "android": {
       "package": "com.kristalblok.oyun",
-      "versionCode": 1,
+      "versionCode": 2,
       "adaptiveIcon": {
         "foregroundImage": "./assets/ikon-on.png",
         "backgroundColor": "#2a2f7d"
