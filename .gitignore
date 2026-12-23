@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+android/
+ios/
+qr.png
+*.keystore
+*.jks
+*.p12
+.env*

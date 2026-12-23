@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Kristal Blok",
+    "slug": "kristal-blok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#131238",
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-status-bar"
+    ],
+    "icon": "./assets/ikon.png",
+    "android": {
+      "package": "com.kristalblok.oyun",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/ikon-on.png",
+        "backgroundColor": "#2a2f7d"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}
